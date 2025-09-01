@@ -1,0 +1,165 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    font-family:'Courier New', Courier, monospace;
+}
+.main{
+    background-image: url("Images/modern.jpeg");
+    height: 80vh;
+    width: 100%;
+    background-size: cover;
+    text-align: center;
+}
+.text{
+    color: white;
+    font-weight: 100%;
+    font-size: 50px;
+    padding-top: 100px;
+    text-align: center;
+}
+.text2{
+    color: whitesmoke;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 1.5em;
+    padding-left: 30%;
+    padding-right: 30%;
+}
+
+button{
+background-color: gold;
+ color: black;
+ padding: 10px 20px;
+ border: none;
+ border-radius: 3px;
+ align-content: center;
+ cursor: pointer;
+ font-size: 20px;
+ font-weight: bold;
+ font-family:'Courier New', Courier, monospace;
+ transition:  0.3s ease;
+ 
+}
+button:hover{
+    background-color: darkgoldenrod;
+    color: white;
+    font-weight: bold;
+}
+.OurServices{
+    background-color: rgb(7, 7, 7);
+    display: flex;
+    margin: 0;
+    padding: 10% 5%;
+    color: whitesmoke;
+    gap: 50px;
+}
+
+.Our{
+    font-size: 20px;
+    font-family: sans-serif;
+    font-weight: bolder;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+hr{
+    height: 3px;
+    width: 15%;
+    background-color: darkgoldenrod;
+    border: none;
+    margin-top: 30px;
+}
+.Services{
+    font-family: sans-serif;
+    font-size: 40px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.paragraph{
+    line-height: 1.5;
+    margin-top: 50px;
+    padding-right: 30px;
+    font-weight: 900;
+}
+
+.btn{
+    padding: 12px 28px;
+    border: none;
+    border-radius: 40px 15px 40px;
+    color: rgb(3, 3, 3);
+    font-weight: bold;
+    background-color: darkgoldenrod;
+    transition: 0.3s ease;
+    margin: 20px;
+}
+.icon{
+    font-size: 40px;
+    border: 2px solid darkgoldenrod;
+    width: 70px;
+    height: 70px;
+    border-radius: 3px;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    display: flex;
+}
+
+.MyPortfolio{
+    background-color: black;
+}
+
+.mywork{
+    color: white;
+    font-size: 50px;
+    font-family: sans-serif;
+    text-align: center;
+    margin-bottom: 40px;
+}
+.test{
+    color: white;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 40px;
+}
+
+.fig{
+    display: flex;
+    gap: 10px;
+}
+.fig img{
+    width: 488px;
+    height:400px ;
+}
+
+
+
+
+
+
+
+/*.MyPortfolio{
+    
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 50px;
+}
+.colum1{
+    
+    display: flex;
+    width: 20px;
+    height: 600px;
+    gap: 10px;
+}
+.colum2{
+    display: flex;
+    width: 20px;
+    height: 790px;
+    gap: 10px;
+} /*
